@@ -1,4 +1,4 @@
-﻿namespace FitFinderDTO
+﻿namespace FitFinderDTO;
     public class Member
     {
         public int Member_Id { get; set; }

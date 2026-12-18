@@ -1,9 +1,7 @@
-﻿
+﻿using Microsoft.AspNetCore.Mvc.TagHelpers;
 using System.Data;
 
-
-
-namespace FitFinderWEB.FitFinderORM
+namespace FitFinderWEB.FitFinderORM.DbContext
 {
     public interface IDbContext
     {
